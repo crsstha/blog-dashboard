@@ -1,0 +1,62 @@
+.button {
+  cursor: pointer;
+  display: inline-block;
+  min-height: 34px;
+  border-radius: 14px;
+  border: 0;
+  width: max-content;
+  color: #15414e;
+  &:focus-visible {
+    outline: 0;
+  }
+  &--primary {
+    background: #69e4a6;
+  }
+
+  &--secondary {
+    border: 1px solid #69e4a6;
+    background: trans parent;
+  }
+
+  &--disabled {
+    background: #f1f2f4;
+    color: #73808c;
+    border: none;
+    opacity: 0.8;
+    cursor: not-allowed;
+  }
+
+  &--small {
+    height: 40px;
+    font-size: 0.75rem;
+    display: inline-flex;
+    padding: 4px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &--medium {
+    height: 48px;
+    font-size: 0.875rem;
+    display: inline-flex;
+    padding: 8px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &--large {
+    height: 56px;
+    font-size: 1rem;
+    display: inline-flex;
+    padding: 12px 24px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &--full {
+    width: 100%;
+  }
+}

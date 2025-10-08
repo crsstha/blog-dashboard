@@ -1,0 +1,19 @@
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.input {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  height: 22px;
+  transition: border 0.2s;
+  width: 100%;
+
+  &:focus {
+    border-color: #69e4a6;
+    outline: none;
+  }
+}

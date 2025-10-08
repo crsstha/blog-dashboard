@@ -1,0 +1,30 @@
+.selectWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.select {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  height: 40px;
+  background-color: white;
+  appearance: none;
+  transition: border 0.2s;
+  width: 100%;
+
+  &:focus {
+    border-color: #69e4a6;
+    outline: none;
+  }
+}
+
+.icon {
+  position: absolute;
+  right: 12px;
+  pointer-events: none;
+  color: #999;
+  width: 20px;
+  height: 20px;
+}
